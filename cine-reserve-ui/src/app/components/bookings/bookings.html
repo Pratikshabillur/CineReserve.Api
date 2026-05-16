@@ -1,0 +1,47 @@
+<section class="bookings-page">
+  <div *ngIf="loading" class="alert alert-info">Loading your bookings...</div>
+  <div *ngIf="error && !loading" class="alert alert-danger">{{ error }}</div>
+
+  <div *ngIf="!loading && bookings.length === 0" class="alert alert-warning">
+    No bookings found. Book seats from the Shows page.
+  </div>
+
+  <div class="row g-3" *ngIf="!loading && bookings.length > 0">
+    <div class="col-12" *ngFor="let booking of bookings">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <div class="d-flex justify-content-between align-items-start mb-3">
+            <div>
+              <h5 class="card-title mb-1">Booking {{ booking.bookingReference }}</h5>
+              <p class="card-text text-muted mb-0">
+                Booked on {{ booking.bookingDate | date:'medium' }}
+              </p>
+            </div>
+            <div class="text-end">
+              <span class="badge bg-primary">Total: ${{ booking.totalAmount }}</span>
+            </div>
+          </div>
+
+          <div class="table-responsive">
+            <table class="table table-sm mb-0">
+              <thead>
+                <tr>
+                  <th>Showtime</th>
+                  <th>Row</th>
+                  <th>Seat</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr *ngFor="let ticket of booking.tickets">
+                  <td>{{ ticket.showtimeId }}</td>
+                  <td>{{ ticket.rowNumber }}</td>
+                  <td>{{ ticket.seatNumber }}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

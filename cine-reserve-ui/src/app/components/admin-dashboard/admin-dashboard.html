@@ -1,0 +1,38 @@
+<section class="admin-dashboard">
+  <div class="d-flex flex-column flex-md-row align-items-start justify-content-between mb-4 gap-3">
+    <div>
+      <h2 class="section-title">Admin Dashboard</h2>
+      <p class="text-muted mb-0">Monitor the movie catalog and show schedule in one streamlined view.</p>
+    </div>
+  </div>
+
+  <div class="row g-4 mb-4">
+    <div class="col-12 col-lg-6">
+      <div class="card shadow-sm h-100">
+        <div class="card-body">
+          <h3 class="h6 fw-semibold">Movies</h3>
+          <ul class="list-group list-group-flush mt-3">
+            <li *ngFor="let movie of movies" class="list-group-item">{{ movie.title || movie.name || 'Untitled' }}</li>
+            <li *ngIf="movies.length === 0" class="list-group-item text-muted">No movies available.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-lg-6">
+      <div class="card shadow-sm h-100">
+        <div class="card-body">
+          <h3 class="h6 fw-semibold">Shows</h3>
+          <ul class="list-group list-group-flush mt-3">
+            <li *ngFor="let show of shows" class="list-group-item">
+              {{ show.movie?.title || 'Show ' + show.id }} - {{ show.startTime ? (show.startTime | date:'short') : 'Unknown time' }}
+            </li>
+            <li *ngIf="shows.length === 0" class="list-group-item text-muted">No shows available.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a routerLink="/movies" class="btn btn-primary">Browse movies</a>
+</section>

@@ -1,0 +1,487 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|c:\\users\\cw\\downloads\\cinereserve.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|c:\\users\\cw\\downloads\\cinereserve.api\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|solutionrelative:controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|c:\\users\\cw\\downloads\\cinereserve.api\\dtos\\createshowtimedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|solutionrelative:dtos\\createshowtimedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|c:\\users\\cw\\downloads\\cinereserve.api\\dtos\\createmoviedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|solutionrelative:dtos\\createmoviedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|c:\\users\\cw\\downloads\\cinereserve.api\\dtos\\bookingrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|solutionrelative:dtos\\bookingrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|c:\\users\\cw\\downloads\\cinereserve.api\\dtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|solutionrelative:dtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|c:\\users\\cw\\downloads\\cinereserve.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|c:\\users\\cw\\downloads\\cinereserve.api\\controllers\\showscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|solutionrelative:controllers\\showscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|c:\\users\\cw\\downloads\\cinereserve.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|solutionrelative:services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|c:\\users\\cw\\downloads\\cinereserve.api\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|solutionrelative:services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|c:\\users\\cw\\downloads\\cinereserve.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|c:\\users\\cw\\downloads\\cinereserve.api\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|solutionrelative:controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|c:\\users\\cw\\downloads\\cinereserve.api\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|solutionrelative:dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|c:\\users\\cw\\downloads\\cinereserve.api\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|solutionrelative:dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|c:\\users\\cw\\downloads\\cinereserve.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|c:\\users\\cw\\downloads\\cinereserve.api\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|solutionrelative:services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|c:\\users\\cw\\downloads\\cinereserve.api\\services\\showservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|solutionrelative:services\\showservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|c:\\users\\cw\\downloads\\cinereserve.api\\services\\movieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|solutionrelative:services\\movieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|c:\\users\\cw\\downloads\\cinereserve.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|solutionrelative:middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|c:\\users\\cw\\downloads\\cinereserve.api\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|solutionrelative:models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|c:\\users\\cw\\downloads\\cinereserve.api\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|solutionrelative:models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|c:\\users\\cw\\downloads\\cinereserve.api\\models\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|solutionrelative:models\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|c:\\users\\cw\\downloads\\cinereserve.api\\models\\ticketdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|solutionrelative:models\\ticketdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|c:\\users\\cw\\downloads\\cinereserve.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\cw\\Downloads\\CineReserve.Api\\Migrations\\20260516041714_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260516041714_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|c:\\users\\cw\\downloads\\cinereserve.api\\models\\showtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|solutionrelative:models\\showtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|c:\\users\\cw\\downloads\\cinereserve.api\\cinereserve.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0093E0BF-0D60-47DD-A355-D61DFC08D7BB}|CineReserve.Api.csproj|solutionrelative:cinereserve.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookingsController.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Controllers\\BookingsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BookingsController.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Controllers\\BookingsController.cs",
+              "RelativeToolTip": "Controllers\\BookingsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:28:20.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\DTOs\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\AuthResponseDto.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\DTOs\\AuthResponseDto.cs",
+              "RelativeToolTip": "DTOs\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:23:53.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T03:47:27.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:27:34.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateShowtimeDto.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\DTOs\\CreateShowtimeDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CreateShowtimeDto.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\DTOs\\CreateShowtimeDto.cs",
+              "RelativeToolTip": "DTOs\\CreateShowtimeDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:39:54.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ShowsController.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Controllers\\ShowsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ShowsController.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Controllers\\ShowsController.cs",
+              "RelativeToolTip": "Controllers\\ShowsController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBoAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:41:23.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookingRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\DTOs\\BookingRequestDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\BookingRequestDto.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\DTOs\\BookingRequestDto.cs",
+              "RelativeToolTip": "DTOs\\BookingRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:18:59.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateMovieDto.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\DTOs\\CreateMovieDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CreateMovieDto.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\DTOs\\CreateMovieDto.cs",
+              "RelativeToolTip": "DTOs\\CreateMovieDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:37:05.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Services\\AuthService.cs",
+              "RelativeToolTip": "Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:26:16.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BookingService.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Services\\BookingService.cs",
+              "RelativeDocumentMoniker": "Services\\BookingService.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Services\\BookingService.cs",
+              "RelativeToolTip": "Services\\BookingService.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAgwEgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:26:48.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MoviesController.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Controllers\\MoviesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MoviesController.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Controllers\\MoviesController.cs",
+              "RelativeToolTip": "Controllers\\MoviesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:38:32.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAGQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T03:51:49.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:22:28.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:22:58.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-16T03:48:49.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "Services\\JwtService.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Services\\JwtService.cs",
+              "RelativeToolTip": "Services\\JwtService.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAACwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:25:01.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MovieService.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Services\\MovieService.cs",
+              "RelativeDocumentMoniker": "Services\\MovieService.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Services\\MovieService.cs",
+              "RelativeToolTip": "Services\\MovieService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:37:45.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ShowService.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Services\\ShowService.cs",
+              "RelativeDocumentMoniker": "Services\\ShowService.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Services\\ShowService.cs",
+              "RelativeToolTip": "Services\\ShowService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAwwFMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:40:39.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:29:30.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TicketDetail.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Models\\TicketDetail.cs",
+              "RelativeDocumentMoniker": "Models\\TicketDetail.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Models\\TicketDetail.cs",
+              "RelativeToolTip": "Models\\TicketDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T03:46:31.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Seat.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Models\\Seat.cs",
+              "RelativeDocumentMoniker": "Models\\Seat.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Models\\Seat.cs",
+              "RelativeToolTip": "Models\\Seat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T03:45:23.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "Models\\Movie.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Models\\Movie.cs",
+              "RelativeToolTip": "Models\\Movie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T03:43:54.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T03:42:58.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "Models\\Booking.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Models\\Booking.cs",
+              "RelativeToolTip": "Models\\Booking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T03:45:56.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20260516041714_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Migrations\\20260516041714_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260516041714_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Migrations\\20260516041714_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260516041714_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T04:17:14.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Showtime.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Models\\Showtime.cs",
+              "RelativeDocumentMoniker": "Models\\Showtime.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\Models\\Showtime.cs",
+              "RelativeToolTip": "Models\\Showtime.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T03:44:42.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CineReserve.Api",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\CineReserve.Api.csproj",
+              "RelativeDocumentMoniker": "CineReserve.Api.csproj",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\CineReserve.Api\\CineReserve.Api.csproj",
+              "RelativeToolTip": "CineReserve.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-16T03:56:18.281Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

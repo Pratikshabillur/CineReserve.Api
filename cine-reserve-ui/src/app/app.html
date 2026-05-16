@@ -1,0 +1,46 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold fs-5" routerLink="/">CineReserve</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarResponsive">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Login</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/register" routerLinkActive="active">Register</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/movies" routerLinkActive="active">Movies</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/shows" routerLinkActive="active">Shows</a>
+        </li>
+        <li class="nav-item" *ngIf="auth.isAuthenticated()">
+          <a class="nav-link" routerLink="/bookings" routerLinkActive="active">Bookings</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/admin" routerLinkActive="active">Admin</a>
+        </li>
+      </ul>
+      <div class="d-flex align-items-center">
+        <button class="btn btn-outline-light btn-sm" type="button" *ngIf="auth.isAuthenticated()" (click)="logout()">Logout</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main class="container py-5">
+  <div class="d-flex flex-column flex-md-row align-items-start justify-content-between mb-4 gap-3">
+    <div>
+      <h1 class="h3 mb-1">{{ title() }}</h1>
+      <p class="text-muted mb-0">A polished reservation experience for movie fans and administrators.</p>
+    </div>
+    <div *ngIf="auth.isAuthenticated()" class="text-muted small">Logged in</div>
+  </div>
+
+  <router-outlet></router-outlet>
+</main>

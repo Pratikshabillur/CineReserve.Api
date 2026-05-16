@@ -1,0 +1,33 @@
+<section class="seat-layout">
+  <div class="d-flex flex-column flex-md-row align-items-start justify-content-between mb-4 gap-3">
+    <div>
+      <h2 class="section-title">{{ showTitle || 'Seat layout' }}</h2>
+      <p class="text-muted mb-0" *ngIf="showId">Show ID: {{ showId }}</p>
+    </div>
+  </div>
+
+  <div *ngIf="seats.length > 0; else loading" class="row g-3 mb-4">
+    <div *ngFor="let seat of seats" class="col-6 col-sm-4 col-md-3">
+      <button type="button"
+        class="btn w-100 text-start shadow-sm py-3"
+        [ngClass]="{
+          'btn-outline-primary': seat.available && !selectedSeats.has(seat.id),
+          'btn-primary': seat.available && selectedSeats.has(seat.id),
+          'btn-secondary disabled': !seat.available
+        }"
+        [disabled]="!seat.available"
+        (click)="toggleSeat(seat)">
+        <div class="fw-semibold">{{ seat.label }}</div>
+        <small class="text-muted">{{ seat.available ? 'Available' : 'Sold' }}</small>
+      </button>
+    </div>
+  </div>
+
+  <ng-template #loading>
+    <div class="alert alert-info">Loading seats...</div>
+  </ng-template>
+
+  <button type="button" class="btn btn-success btn-lg" (click)="bookSeats()" [disabled]="selectedSeats.size === 0">
+    Book selected seats
+  </button>
+</section>

@@ -1,0 +1,25 @@
+<section class="shows-page">
+  <div class="d-flex flex-column flex-md-row align-items-start justify-content-between mb-4 gap-3">
+    <div>
+      <h2 class="section-title">Showtimes</h2>
+      <p class="text-muted mb-0">Select a showtime and reserve your seat before tickets sell out.</p>
+    </div>
+  </div>
+
+  <div *ngIf="shows.length > 0; else noShows" class="row g-4">
+    <article *ngFor="let show of shows" class="col-12 col-md-6 col-xl-4">
+      <div class="card h-100 shadow-sm">
+        <div class="card-body d-flex flex-column">
+          <h3 class="h5 fw-semibold">{{ show.movie?.title || 'Show ' + show.id }}</h3>
+          <p class="mb-1"><strong>Time:</strong> {{ show.startTime ? (show.startTime | date:'medium') : 'TBD' }}</p>
+          <p class="mb-3"><strong>Price:</strong> {{ show.basePrice ? ('$' + show.basePrice.toFixed(2)) : 'N/A' }}</p>
+          <a [routerLink]="['/seats', show.id]" class="btn btn-outline-primary mt-auto">View Seats</a>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <ng-template #noShows>
+    <div class="alert alert-warning">No shows found yet.</div>
+  </ng-template>
+</section>

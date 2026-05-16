@@ -1,0 +1,41 @@
+<div class="row justify-content-center">
+  <div class="col-12 col-md-6 col-lg-5">
+    <div class="card card-shadow border-0 overflow-hidden">
+      <div class="card-body p-5">
+        <div class="mb-4 text-center">
+          <span class="badge bg-primary rounded-pill mb-2">Welcome back</span>
+          <h2 class="h4 fw-bold">Sign in to CineReserve</h2>
+          <p class="text-muted mb-0">Use your account to book movies and manage your schedule.</p>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Username</label>
+          <input
+            class="form-control form-control-lg"
+            [(ngModel)]="username"
+            placeholder="Enter your username">
+        </div>
+
+        <div class="mb-4">
+          <label class="form-label">Password</label>
+          <input
+            class="form-control form-control-lg"
+            type="password"
+            [(ngModel)]="password"
+            placeholder="Enter your password">
+        </div>
+
+        <button
+          class="btn btn-primary btn-lg w-100"
+          (click)="login()">
+          Login
+        </button>
+
+        <div class="text-center mt-4">
+          <span class="text-muted">New to CineReserve?</span>
+          <a routerLink="/register" class="fw-semibold text-decoration-none">Create an account</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

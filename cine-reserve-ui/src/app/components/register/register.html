@@ -1,0 +1,45 @@
+<div class="row justify-content-center">
+  <div class="col-12 col-md-6 col-lg-5">
+    <div class="card card-shadow border-0 overflow-hidden">
+      <div class="card-body p-5">
+        <div class="mb-4 text-center">
+          <span class="badge bg-success rounded-pill mb-2">Join CineReserve</span>
+          <h2 class="h4 fw-bold">Create your account</h2>
+          <p class="text-muted mb-0">Quickly register and start booking your favorite shows.</p>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Username</label>
+          <input
+            class="form-control form-control-lg"
+            [(ngModel)]="username"
+            placeholder="Choose a username">
+        </div>
+
+        <div class="mb-4">
+          <label class="form-label">Password</label>
+          <input
+            class="form-control form-control-lg"
+            type="password"
+            [(ngModel)]="password"
+            placeholder="Create a strong password">
+        </div>
+
+        <div *ngIf="errorMessage" class="alert alert-danger">
+          {{ errorMessage }}
+        </div>
+
+        <button
+          class="btn btn-success btn-lg w-100"
+          (click)="register()">
+          Register
+        </button>
+
+        <div class="text-center mt-4">
+          <span class="text-muted">Already registered?</span>
+          <a routerLink="/" class="fw-semibold text-decoration-none">Login now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
